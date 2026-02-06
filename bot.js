@@ -4,7 +4,7 @@ const express = require('express');
 // --- FIREBASE IMPORT ---
 // Hamarino fa ao amin'ny 'firebase.js' dia misy 'export' an'ireo rehetra ireo
 const { db, doc, setDoc, getDoc, updateDoc, collection, addDoc, getDocs, deleteDoc, query, where, increment } = require('./firebase');
-
+//--- BOT --
 // --- CONFIGURATION ---
 const BOT_TOKEN = "8228091809:AAFzh0dTHemtrVkkzm84vPc4_nT-XjmTWJ0";
 const ADMIN_ID = "8207051152"; 
